@@ -2,7 +2,11 @@
 
 IT professional in Lagos, working toward **Network Technician, IT Support and Cybersecurity** roles. I learn by building things and breaking them on purpose, then writing down how I fixed them.
 
-**What I work with:** Cisco networking (VLANs, OSPF, ACLs, NAT, SSH hardening), Linux, PHP and MySQL, and endpoint and mobile device management from field work. Certifications from Cisco Networking Academy, Oracle, TryHackMe and AWS training.
+**What I work with:** Cisco networking (VLANs, OSPF, ACLs, NAT, SSH hardening), Linux, PHP and MySQL, and endpoint and mobile device management from field work.
+
+**Certifications:** 19 and counting, including Cisco's Network Technician and Junior Cybersecurity Analyst career paths, plus Oracle, TryHackMe and AWS training.
+
+**Currently learning:** Python for network automation, on Linux.
 
 ---
 
@@ -23,3 +27,5 @@ An offline-first AI learning companion for Nigerian public school students who d
 ---
 
 📍 Lagos, Nigeria · Open to Network Technician, IT Support and Cybersecurity roles
+
+📫 [LinkedIn](https://linkedin.com/in/sadat-kelvin-2087043a4) · biga0day@gmail.com
